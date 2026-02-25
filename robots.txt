@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /track_click.php
+Disallow: /track_contact_reveal.php
+
+Sitemap: https://kitchenworktopexperts.co.uk/sitemap.php
